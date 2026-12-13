@@ -1,0 +1,43 @@
+/*
+Theme Name: Hotel Relaxx
+Description: Motyw blokowy Hotel Relaxx (MP2, L04) na podstawie projektu MP1.
+Author: Autor projektu MP2
+Version: 0.1.0
+Requires at least: 6.6
+Tested up to: 7.0
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: hotel-relaxx
+Tags: block-patterns, full-site-editing
+*/
+
+/* Wyjątki stylistyczne: większość systemu projektowego jest w theme.json. */
+:root { --hr-green: #183b34; --hr-gold: #e6d2a6; }
+html { scroll-behavior: smooth; }
+body { overflow-wrap: break-word; }
+:where(a, button, input, select, textarea, summary, [tabindex]:not([tabindex="-1"])):focus-visible {
+  outline: 3px solid #ad630f;
+  outline-offset: 4px;
+}
+.wp-block-button__link, button, input[type="submit"] { min-height: 44px; box-sizing: border-box; }
+.wp-block-navigation a { padding-block: 6px; min-height: 24px; }
+.hotel-relaxx-cards .wp-block-image { width: 100%; margin-bottom: 20px; }
+.hotel-relaxx-cards .wp-block-image img { display: block; width: 100%; height: auto; aspect-ratio: 4/3; object-fit: cover; border-radius: 12px; }
+.hotel-relaxx-cards .wp-block-column { display:flex; flex-direction:column; }
+.hotel-relaxx-cards .wp-block-heading { margin-top: 0; }
+.hotel-relaxx-cards .wp-block-group { height: 100%; }
+.hotel-relaxx-card { border: 1px solid #dedbd2; border-radius: 12px; padding: 18px; background: #fff; }
+.hotel-relaxx-card img { transition: transform .18s ease; }
+.hotel-relaxx-card:hover img { transform: scale(1.015); }
+.wp-block-post-content a:not(.wp-block-button__link) { text-underline-offset: 3px; }
+.wpcf7 input:not([type="checkbox"]):not([type="submit"]), .wpcf7 textarea, .wpcf7 select { width: 100%; max-width: 100%; box-sizing:border-box; padding:12px; border: 1px solid #627368; border-radius:6px; font:inherit; }
+@media (max-width: 640px) {
+  .hotel-relaxx-cards { gap: 30px; }
+  .wp-block-buttons { gap: 12px; }
+  .wp-block-button__link { text-align:center; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}

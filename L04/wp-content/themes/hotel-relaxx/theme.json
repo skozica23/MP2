@@ -1,0 +1,175 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "color": {
+      "palette": [
+        {
+          "slug": "primary",
+          "name": "Ciemna zieleń",
+          "color": "#183b34"
+        },
+        {
+          "slug": "accent",
+          "name": "Złoto",
+          "color": "#e6d2a6"
+        },
+        {
+          "slug": "base",
+          "name": "Jasne tło",
+          "color": "#f8f6f1"
+        },
+        {
+          "slug": "text",
+          "name": "Tekst",
+          "color": "#24332e"
+        },
+        {
+          "slug": "muted",
+          "name": "Tło sekcji",
+          "color": "#f3f0e9"
+        },
+        {
+          "slug": "soft",
+          "name": "Ciemnoszara zieleń",
+          "color": "#627368"
+        },
+        {
+          "slug": "white",
+          "name": "Biel",
+          "color": "#ffffff"
+        }
+      ]
+    },
+    "spacing": {
+      "units": [
+        "px",
+        "em",
+        "rem",
+        "%",
+        "vw"
+      ],
+      "spacingSizes": [
+        {
+          "slug": "20",
+          "name": "Mały",
+          "size": "12px"
+        },
+        {
+          "slug": "30",
+          "name": "Normalny",
+          "size": "20px"
+        },
+        {
+          "slug": "40",
+          "name": "Większy",
+          "size": "36px"
+        },
+        {
+          "slug": "50",
+          "name": "Duży",
+          "size": "64px"
+        }
+      ]
+    },
+    "layout": {
+      "contentSize": "1000px",
+      "wideSize": "1200px"
+    },
+    "typography": {
+      "fluid": true,
+      "fontSizes": [
+        {
+          "slug": "small",
+          "name": "Mały",
+          "size": "14px"
+        },
+        {
+          "slug": "medium",
+          "name": "Średni",
+          "size": "18px"
+        },
+        {
+          "slug": "large",
+          "name": "Duży",
+          "size": "28px"
+        },
+        {
+          "slug": "x-large",
+          "name": "Bardzo duży",
+          "size": "42px"
+        }
+      ]
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "var(--wp--preset--color--base)",
+      "text": "var(--wp--preset--color--text)"
+    },
+    "typography": {
+      "fontFamily": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Arial, sans-serif",
+      "lineHeight": "1.7"
+    },
+    "spacing": {
+      "blockGap": "24px"
+    },
+    "elements": {
+      "heading": {
+        "color": {
+          "text": "var(--wp--preset--color--primary)"
+        },
+        "typography": {
+          "fontWeight": "600",
+          "lineHeight": "1.2"
+        }
+      },
+      "button": {
+        "color": {
+          "background": "var(--wp--preset--color--accent)",
+          "text": "var(--wp--preset--color--primary)"
+        },
+        "border": {
+          "radius": "6px"
+        },
+        "typography": {
+          "fontWeight": "600"
+        }
+      },
+      "link": {
+        "color": {
+          "text": "var(--wp--preset--color--primary)"
+        }
+      }
+    },
+    "blocks": {
+      "core/navigation": {
+        "typography": {
+          "fontSize": "15px"
+        }
+      }
+    }
+  },
+  "templateParts": [
+    {
+      "name": "header",
+      "title": "Nagłówek",
+      "area": "header"
+    },
+    {
+      "name": "footer",
+      "title": "Stopka",
+      "area": "footer"
+    }
+  ],
+  "customTemplates": [
+    {
+      "name": "page-landing",
+      "title": "Hotel Relaxx – strona demonstracyjna",
+      "postTypes": [
+        "page"
+      ]
+    }
+  ]
+}
