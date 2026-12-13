@@ -1,0 +1,26 @@
+/*
+Theme Name: Hotel Relaxx – MF Child
+Template: twentytwentyone
+Description: Motyw potomny Twenty Twenty-One, MP2 / L05: hooki, style bloków i szablon O nas.
+Author: Autor projektu MP2
+Version: 1.0.0
+Requires at least: 6.6
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: mf-child
+*/
+:root { --mf-accent: #183b34; --mf-gold: #e6d2a6; --mf-background: #f8f6f1; }
+body { background-color: var(--mf-background); color: #24332e; }
+a { color: #183b34; text-underline-offset: 3px; }
+a:hover { color: #285d50; }
+h1,h2,h3,h4 { font-family: Georgia, "Times New Roman", serif; color: #183b34; }
+:where(a, button, input, textarea, select):focus-visible { outline: 3px solid #ad630f; outline-offset: 4px; }
+.wp-block-button__link { min-height:44px; box-sizing:border-box; }
+.wp-block-button.is-style-mf-cien .wp-block-button__link { box-shadow: 0 5px 0 #183b34; }
+.wp-block-group.is-style-mf-karta { border: 1px solid #b8c5bd; padding: 26px; border-radius: 12px; background-color: #fff; }
+.mf-o-nas { max-width: 1100px; margin-inline: auto; }
+.mf-o-nas .mf-lead { font-size: clamp(18px,2.4vw,25px); }
+.mf-note { border-left: 4px solid #183b34; padding: 15px 20px; background: #f3f0e9; margin-block: 25px; }
+.mf-info-firmy { background: #f3f0e9; padding: 20px; border-radius: 10px; }
+@media (prefers-reduced-motion: reduce) { *,*::before,*::after { animation-duration: .01ms!important; transition-duration: .01ms!important; } }
